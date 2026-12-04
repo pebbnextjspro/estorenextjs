@@ -8,6 +8,7 @@ import { useTheme } from "./context/ThemeContext";
 import { useRouter } from "next/navigation";
 import clientaxios from "@/components/axiosinstance";
 import axios from "axios";
+import CategorySliderNew from "@/components/CategorySliderNew";
 
 export default function Home() {
 
@@ -60,6 +61,7 @@ GetCookie()
         
       <Hero/>
       <CategorySlider/>
+      {/* <CategorySliderNew minItems={2} maxItems={6}/> */}
       <Products/>
     </main>
   );

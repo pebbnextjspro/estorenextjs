@@ -622,7 +622,7 @@ console.log('wishlistdata' , wishlistdata)
                 <div className='productnamecontainer'>
                   <Tooltip>
                     {/* ///////////////// */}
-                    <span className={`productname ${darkmode ? 'dark' : ''}`}>{data.ProductName}</span>
+                    <span className={`productname line-clamp-1 ${darkmode ? 'dark' : ''}`}>{data.ProductName}</span>
                   </Tooltip>
                 </div>
                 <div className='productnamecontainer'>

@@ -135,7 +135,7 @@ export function ThemeProvider({ children }) {
             
             },[])
 
-
+console.log('categorylist' , categorylist)
            
             
 
@@ -146,7 +146,7 @@ export function ThemeProvider({ children }) {
       cartcounter , setcartcounter,cartserverqty , setcartserverqty,cartserverprice , setcartserverprice,
       contextsingleitemqty , setcontextsingleitemqty,userid , setuserid,popupuseractive , setpopupuseractive,
       headeractive , setheaderactive,cartshipcharges , setcartshipcharges,grandtotal , setgrandtotal,
-      wishlistqty , setwishlistqty,GetWishListQty,invoicetotal , setinvoicetotal,GetInvoiceTotal
+      wishlistqty , setwishlistqty,GetWishListQty,invoicetotal , setinvoicetotal,GetInvoiceTotal,GeCategoryData
       }}>
       {children}
     </ThemeContext.Provider>

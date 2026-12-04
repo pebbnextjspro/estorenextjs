@@ -20,6 +20,7 @@ function CheckOut() {
     const router = useRouter();
     const [products , setproducts] = useState({})
     const [useraddress , setuseraddress] = useState();
+    const [invoiceamount , setinvoiceamount] = useState(localStorage.getItem('grandtotal'))
     // const finalpro = products.join(':')
 console.log('products', products) 
 
@@ -174,7 +175,8 @@ e.preventDefault();
          
        
 
-const res = await axios.post(`${process.env.NEXT_PUBLIC_API_BASE_URL}/api/admin/send-email`, {cartitems,formfields,invoicetotal})
+const res = await axios.post(`${process.env.NEXT_PUBLIC_API_BASE_URL}/api/admin/send-email`, 
+  {cartitems,formfields,invoicenumber,invoiceamount})
 
 if (res.data.success) {
 

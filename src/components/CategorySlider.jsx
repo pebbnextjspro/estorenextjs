@@ -14,7 +14,7 @@ import clientaxios from "./axiosinstance";
 
 function CategorySlider() {
   
-    const {darkmode  ,setcategoryid, categorylist,setproductcolor, setactivecontext } = useTheme();
+    const {darkmode  ,setcategoryid, categorylist,setproductcolor, setactivecontext,GeCategoryData } = useTheme();
    
 
     const handleSubmit = (id) => {
@@ -23,7 +23,11 @@ function CategorySlider() {
     setactivecontext(false);
     }
 
-    
+    useEffect(() => {
+
+      GeCategoryData();
+
+    },[])
       
       
 
@@ -69,15 +73,20 @@ function CategorySlider() {
   categorylist?.length !== 0 && categorylist?.map((data) => (
     <SwiperSlide
     onClick={() => handleSubmit(data.id)}
-    key={data.id} className="flex! flex-col! items-center! justify-center! bg-white! p-7! rounded-2xl!
-  w-40! h-40! cursor-pointer! categoryslider">
-          
-                <Image
+    key={data.id} className={`categoryslider  ${darkmode ? 'dark' : ''}`}>
+          <div className="imagewrapper flex items-center justify-center">
+<Image
                   src={`${process.env.NEXT_PUBLIC_IMAGE_LINK}${data.CategoryImgUrl}`}
                   alt='headphone'
-                  width={100}
-                  height={100}
+                  width={80}
+                  height={80}
                 />                
+
+          </div>
+          <div className={`contentwrapper flex items-center justify-center ${darkmode ? 'dark' : ''}`}>
+      <span>{data.CategoryName}</span>
+          </div>
+              
             </SwiperSlide>
   ))
  }

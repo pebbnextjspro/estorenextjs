@@ -278,6 +278,8 @@ setloading(false)
       
             
                 if (res.data.success) {
+
+                  console.log("response from cart delete" , res)
       
                   // const sorteddata = [...res.data.Data].sort((a , b) => {
       

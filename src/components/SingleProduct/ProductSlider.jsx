@@ -43,7 +43,8 @@ console.log(image)
         <div className='mainimage h-3/4 flex items-center justify-center'>
 
        {
-        image === undefined ? <Image src={`${process.env.NEXT_PUBLIC_IMAGE_LINK}${jsonimagearray[0]}`} alt='Headphone' width={500} height={500} /> :
+        image === undefined ? <Image src={`${process.env.NEXT_PUBLIC_IMAGE_LINK}${jsonimagearray[0]}`} alt='Headphone' 
+        width={500} height={500} /> :
         <Image src={`${process.env.NEXT_PUBLIC_IMAGE_LINK}${image}`} alt='Headphone' width={500} height={500} />
        }
            {/* {
@@ -58,7 +59,7 @@ image===2 ? <Image src={`${process.env.NEXT_PUBLIC_IMAGE_LINK}${jsonimagearray[2
     {
         jsonimagearray.length !== 0 && jsonimagearray.map((data , index) => (
             <div key={index}>
-                <Image src={`${process.env.NEXT_PUBLIC_IMAGE_LINK}${data}`} alt='Headphone' width={100} height={100}
+                <Image src={`${process.env.NEXT_PUBLIC_IMAGE_LINK}${data}`} alt='Headphone' width={50} height={50}
             onClick={() => handleClick(data)} />
             </div>
         ))

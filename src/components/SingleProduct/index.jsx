@@ -201,39 +201,6 @@ const router = useRouter();
       
 
     }
-    //  const GetSingleQtyData = async () => {
-           
-    //           try {
-           
-    //             const res = await clientaxios.get(`/api/admin/cart/singleitem-qty/${1}/${25}`);
-     
-           
-    //            if (res.data.success) {
-     
-    //              // const sorteddata = [...res.data.Data].sort((a , b) => {
-     
-    //              //   return a.CategoryName.localeCompare(b.CategoryName)
-    //              // })
-     
-    //              const getqty = (res.data.Data[0].ProductQty)
-           
-    //                setcontextsingleitemqty(Number(getqty));
-           
-    //            }
-           
-               
-    //           } catch (error) {
-           
-    //            if(error.response) {
-           
-    //                alert(error.response.data.msg)
-    //            } else {
-           
-    //                alert('Server is not responding')
-    //            }
-               
-    //           }
-    //        }
     
 
      const GetColors = async () => {

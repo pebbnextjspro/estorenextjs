@@ -9,6 +9,7 @@ import { useRouter } from "next/navigation";
 import clientaxios from "@/components/axiosinstance";
 import axios from "axios";
 import CategorySliderNew from "@/components/CategorySliderNew";
+import Sidebar from "@/components/Sidebar";
 
 export default function Home() {
 
@@ -58,8 +59,10 @@ GetCookie()
 
   return (
     <main>
-        
-      <Hero/>
+    <div className="sidebarmodal">
+      <Sidebar/>
+    </div>
+        <Hero/>
       <CategorySlider/>
       {/* <CategorySliderNew minItems={2} maxItems={6}/> */}
       <Products/>

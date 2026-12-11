@@ -1,32 +1,23 @@
 "use client"
 import React, { useEffect, useState } from 'react'
 import clientaxios from './axiosinstance';
+import { FaHeart } from "react-icons/fa";
+
 
 function TestComp() {
 
-    const [arraysort , setarraysort] = useState([{ID: 1, Name: 'Ali' , LastName: 'Zahid'},
-        {ID: 2, Name: 'Musa' , LastName: 'Nadir'},
-        {ID: 3, Name: 'Qasim' , LastName: 'Ali'},
-        {ID: 4, Name: 'Bhutta' , LastName: 'Bashir'}
-    ])
-
-    const sorteddata = [...arraysort].sort((a , b) => {
-
-       return a.Name.localeCompare(b.Name)
-        
-    })
+  
     
 
 
      const [listdata , setlistdata] = useState([]);
-     const [search , setsearch] = useState('')
     
     
           const GetData = async () => {
           
              try {
           
-               const res = await clientaxios.get(`/api/admin/products/product-list`);
+               const res = await clientaxios.get(`/api/admin/products/product-listnextjstest`);
           
               if (res.data.success) {
           
@@ -57,54 +48,24 @@ function TestComp() {
              
           
           },[])
-    
+    console.log('listdata' , listdata)
 
   return (
    <>
-    <div>
-      <h2>Test</h2>
-      <h2>Test</h2>
-      <h2>Test</h2>
-      <h2>Test</h2>
-      <h2>Test</h2>
-      <h2>Test</h2>
-      <h2>Test</h2>
-      
+ <div>
+   {
+    listdata.map((data) => (
+         <div key={data.id}>
+            
+        <h6>wishlistid: 
+            {
+                data.WishlitId ? <FaHeart style={{color: "red"}}/> : <FaHeart style={{color: "green"}}/>
+            }</h6>
+        <h6>ProductName: {data.ProductName}</h6>
     </div>
-    {/* <div>
-        <input type="text" value={search}  onChange={(e) => setsearch(e.target.value)} placeholder='search' />
-    </div>
-    <table>
-        <thead>
-            <tr>
-                <th>PRoductname</th>
-                <th>oldprice</th>
-                <th>productdes</th>
-            </tr>
-        </thead>
-        <tbody>
-           {
-            listdata?.filter((data) => {
-                if (search === '') {
-
-                    return data
-                } else {
-
-                    return (
-                        data.ProductImages2?.toLowerCase().includes(search) || 
-                        data.ProductName?.toLowerCase().includes(search)
-                    )
-                }
-            }).map((data) => (
-                 <tr>
-                 <td>{data.ProductName}</td>
-                <td>{'Rs.'+Number(data.ProductOldPrice).toLocaleString("en-pk")}</td>
-                <td>{data.ProductImages2}</td>
-            </tr>
-            ))
-           }
-        </tbody>
-    </table> */}
+    ))
+   }
+ </div>
    </>
   )
 }

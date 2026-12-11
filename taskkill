@@ -1,0 +1,4 @@
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      285     259     285      16616  pty0      197108 15:11:29 /usr/bin/PS
+      259     258     259      23408  pty0      197108 15:11:22 /usr/bin/bash
+      258       1     258      31280  ?         197108 15:11:22 /usr/bin/mintty

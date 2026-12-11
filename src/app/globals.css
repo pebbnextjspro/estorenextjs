@@ -929,6 +929,126 @@ background-color: #fff;
     border-radius: 7px;
     box-shadow: 1px 0px 5px rgba(0, 0, 0, 0.3);
 }
+
+.sidebarcontent{
+
+box-shadow: rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px, rgba(17, 17, 26, 0.1) 0px 24px 80px;
+position: fixed;
+z-index: 1000;
+width: 100px;
+  /* border-right: 1px solid rgba(0, 0, 0, 0.3); */
+  height: 100% !important;
+}
+
+.sidebarmodal{
+
+  position: fixed;
+  z-index: 1000;
+}
+
+.sidebarmodal Button{
+
+ background-color: rgba(0, 0, 0, 0.8) !important;
+    color: #fff !important;
+    margin-left: 257px !important;
+    margin-top: 12px;
+    text-transform: capitalize;
+    width: 150px;
+
+}
+
+.boxmodel{
+
+ background-color: #fff !important;
+    height: 100%;
+    padding: 20px;
+    overflow: hidden;
+    overflow-y: scroll;
+   
+}
+
+.boxmodel ul{
+
+  padding: 0;
+
+}
+
+.boxmodel ul li{
+
+  background-color: #000;
+  width: 100%;
+  height: 50px;
+  margin-left: 0px !important;
+}
+
+.boxmodel .mainbutton button{
+
+  background-color: #000 !important;
+  width: 200px !important;
+  height: 40px !important;
+  color: #fff !important;
+  text-transform: capitalize !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: auto !important;
+}
+
+
+
+.boxmodel .listbutton button{
+
+  background-color: #DC2626 !important;
+  width: 200px !important;
+  height: 40px !important;
+  color: #fff !important;
+  text-transform: capitalize !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: auto !important;
+  margin-top: 5px !important;
+  margin-left: 7px;
+}
+
+.boxmodel .listbutton{
+
+opacity: 0;
+  visibility: hidden;
+  max-height: 0;
+  overflow: hidden;
+transition: all 0.5s ease-in-out;
+
+}
+
+.boxmodel .listbutton.active{
+  opacity: 1;
+  visibility: visible !important;
+  max-height: 500px;
+}
+
+.navbararrow{
+
+  transform: rotate(270deg);
+  transition: transform 0.5s ease-in-out;
+  font-size: 22px !important;
+}
+
+.navbararrow.active{
+
+  transform: rotate(0deg);
+}
+
+/* .wishbuttonpro{
+
+  color: red !important;
+}
+
+.wishbuttonpro.active{
+
+  color: green !important;
+} */
+
 /* ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
 
 @media (max-width: 480px) {

@@ -26,6 +26,7 @@ function Products() {
   const [minprice, setminprice] = useState(100);
   const [maxprice, setmaxprice] = useState(0);
   const [wishlistdata , setwishlistdata] = useState([]);
+  const [activewish , setactivewish] = useState(null)
 
   const router = useRouter();
 
@@ -488,6 +489,10 @@ function Products() {
 
   }, [categoryid])
 
+  const handleWishActive = (id) => {
+
+    setactivewish(id)
+  }
 
 
   useEffect(() => {
@@ -504,7 +509,6 @@ function Products() {
 
   }, [])
 
-console.log('wishlistdata' , wishlistdata)
 
   return (
     <>
@@ -611,7 +615,10 @@ console.log('wishlistdata' , wishlistdata)
                 <div onClick={() => handleWishButton(data.id, data.ProductName, data.ProductImages2, data.ProductColor,
                   data.ProductNewPrice, data.ProductOldPrice, 1, localStorage.getItem('userid'), 1, data.ProductImages1,
                   data.ProductShipCharges)}>
-                   <FaHeart className='wishbutton absolute top-5 right-2' style={{ color: "green" }} />
+                    <FaHeart className='wishbuttonpro absolute top-5 right-2'/>
+                   {/* <div onClick={() => handleWishActive(data.id)}>
+                    <FaHeart className={`wishbuttonpro absolute top-5 right-2 ${activewish === data.id ? 'active' : ''}`}/>
+                   </div> */}
                 </div>
                 <div>
                   <FaEye className='viewbtn' />
